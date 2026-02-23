@@ -1,0 +1,9 @@
+summary:
+    evidence_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/data-boundary-evidence.yaml
+    agent_local_data: 1
+    mcp_data: 1
+    evidence_links: 2
+    unique_sources: 2
+    coverage_classes: 2
+    issues: 0
+    status: pass

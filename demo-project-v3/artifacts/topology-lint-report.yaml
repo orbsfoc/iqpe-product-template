@@ -1,0 +1,7 @@
+summary:
+    topology_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/portfolio-topology.yaml
+    repositories: 2
+    services: 1
+    valid_services: 1
+    issues: 0
+    status: pass

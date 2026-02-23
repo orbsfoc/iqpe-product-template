@@ -1,6 +1,22 @@
 units:
   - unit_id: UNIT-SVC-DEMO-01
-    kind: service
-    repo: iqpe-mcp-runtime
-    path: Tooling/docflow/internal/runner/v2_demo_readiness.go
-    owner: platform-core
+    unit_type: service
+    repo_name: iqpe-mcp-runtime
+    repo_path: Tooling/docflow/internal/runner/v2_demo_readiness.go
+    owner_team: platform-core
+    domain: runtime-tooling
+    linked_req_ids:
+      - REQ-DEMO-001
+    linked_plan_ids:
+      - PLAN-DEMO-001
+    linked_adr_ids:
+      - ADR-001
+    linked_tc_ids:
+      - TC-RUNTIME-001
+    linked_test_ids:
+      - TEST-UNIT-DEMO-001
+    build_command: go test ./...
+    test_command: go test ./...
+    deploy_reference: docs/operations/runtime-topology.md#svc-demo-01
+    status: ACTIVE
+    last_reviewed_at: 2026-02-23

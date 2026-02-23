@@ -4,3 +4,8 @@ architecture_artifacts:
 operations_artifacts:
   - runbook-api
   - oncall-handoff
+architecture_to_operations:
+  adr-001:
+    - runbook-api
+  service-model:
+    - oncall-handoff

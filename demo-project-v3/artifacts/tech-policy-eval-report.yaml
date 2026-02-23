@@ -1,0 +1,14 @@
+summary:
+    policy_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/phase-tech-policy.yaml
+    status: pass
+input:
+    project_phase: MVP
+    environment: DEMO
+    decision_type: ORCHESTRATION
+    technology: docker-compose
+result:
+    policy_result: ALLOWED_WITH_CONDITION
+    conditions_required:
+        - non-production-use-only
+    exception_required: false
+    approval_status: APPROVED

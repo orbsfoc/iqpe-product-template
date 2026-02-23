@@ -7,3 +7,12 @@ services:
   - service_id: SVC-DEMO-01
     repo_id: iqpe-mcp-runtime
     path: Tooling/docflow
+    owner_team: runtime-platform
+    build_command: go test ./...
+    test_command: go test ./...
+    runtime_reference: docs/operations/runtime-topology.md#svc-demo-01
+    linked_architecture_ids:
+      - adr-001
+    linked_runbook_paths:
+      - docs/operations/runbook-api.md
+    status: ACTIVE

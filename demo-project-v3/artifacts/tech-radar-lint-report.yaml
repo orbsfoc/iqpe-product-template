@@ -1,0 +1,15 @@
+summary:
+    radar_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/tech-radar-summary.yaml
+    entries: 1
+    issues: 0
+    adopt: 1
+    trial: 0
+    hold: 0
+    retire: 0
+    release_risks: 0
+    status: pass
+entries:
+    - item_id: RAD-001
+      technology: redis
+      disposition: ADOPT
+      result: pass

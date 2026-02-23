@@ -1,0 +1,8 @@
+summary:
+    metadata_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/code-unit-metadata.yaml
+    overview_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/human-readable-overviews.yaml
+    units: 1
+    valid_units: 1
+    overview_sections: 4
+    issues: 0
+    status: pass

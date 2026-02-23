@@ -1,0 +1,11 @@
+summary:
+    register_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/new-library-decisions.yaml
+    decisions: 1
+    issues: 0
+    blocked: 0
+    proposed: 0
+    status: pass
+decisions:
+    - decision_id: NLD-001
+      approval_status: APPROVED
+      result: pass

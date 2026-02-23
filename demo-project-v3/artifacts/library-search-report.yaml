@@ -1,0 +1,15 @@
+summary:
+    catalog_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/library-catalog.yaml
+    total: 1
+    matches: 1
+    status: pass
+matches:
+    - library_id: LIB-HTTP-001
+      name: shared-http-client
+      owner: platform-core
+      status: approved
+filters:
+    capability: ""
+    query: shared
+    runtime: ""
+    status: ""

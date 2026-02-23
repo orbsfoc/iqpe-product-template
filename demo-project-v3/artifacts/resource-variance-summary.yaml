@@ -1,0 +1,25 @@
+summary:
+    estimation_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/plan-resource-estimation.yaml
+    usage_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/developer-agent-usage-report.yaml
+    estimated_items: 1
+    usage_items: 1
+    compared_items: 1
+    coverage_gaps: 0
+    threshold_breaches: 0
+    issues: 0
+    status: pass
+thresholds:
+    request_ratio: 0.5
+    token_ratio: 0.5
+items:
+    - plan_id: PLAN-DEMO-001
+      slice_id: FULL_PLAN
+      estimated_requests: 18
+      actual_requests: 16
+      request_variance: -2
+      request_variance_ratio: -0.1111
+      estimated_total_tokens: 44000
+      actual_total_tokens: 40900
+      token_variance: -3100
+      token_variance_ratio: -0.0705
+      threshold_breached: false

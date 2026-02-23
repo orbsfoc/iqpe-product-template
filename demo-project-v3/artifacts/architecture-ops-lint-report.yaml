@@ -1,0 +1,8 @@
+summary:
+    boundary_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/architecture-operations-boundary.yaml
+    architecture_artifacts: 2
+    operations_artifacts: 2
+    linked_architecture: 2
+    unlinked_architecture: 0
+    issues: 0
+    status: pass

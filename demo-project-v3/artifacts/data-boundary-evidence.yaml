@@ -1,9 +1,17 @@
 agent_local_data:
   - source: workspace-files
     class: mutable-context
+    retrieval_method: direct-read
+    freshness_sla: per-commit
+    trust_level: medium
 mcp_data:
   - source: docs-graph
     class: authoritative-read
+    retrieval_method: mcp-action
+    freshness_sla: per-run
+    trust_level: high
 evidence_links:
   - artifact: artifacts/phase-tech-policy.yaml
     reason: policy-evaluation-input
+  - artifact: artifacts/v2-demo-readiness-report.yaml
+    reason: release-gate-baseline

@@ -1,0 +1,8 @@
+summary:
+    graph_path: ../../portfolio/iqpe-product-template/demo-project-v3/artifacts/session-plan-orchestration.yaml
+    sessions: 1
+    sequenced_tracks: 1
+    concurrent_tracks: 0
+    issues: 0
+    status: pass
+issues: []
