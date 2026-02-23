@@ -1,0 +1,18 @@
+agent_reports:
+  - run_id: RUN-DEMO-001
+    plan_id: PLAN-DEMO-001
+    slice_id: FULL_PLAN
+    agent_id: dev-agent-01
+    actual_requests: 16
+    actual_prompt_tokens: 29800
+    actual_completion_tokens: 11100
+    actual_total_tokens: 40900
+    duration_seconds: 1240
+    status: PASS
+    report_timestamp: 2026-02-23T00:10:00Z
+summary:
+  total_runs: 1
+  total_requests: 16
+  total_tokens: 40900
+  variance_requests: -2
+  variance_tokens: -3100

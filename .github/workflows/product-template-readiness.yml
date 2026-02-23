@@ -42,3 +42,5 @@ jobs:
           test -f demo-project-v3/artifacts/data-boundary-evidence.yaml
           test -f demo-project-v3/artifacts/code-unit-metadata.yaml
           test -f demo-project-v3/artifacts/human-readable-overviews.yaml
+          test -f demo-project-v3/artifacts/plan-resource-estimation.yaml
+          test -f demo-project-v3/artifacts/developer-agent-usage-report.yaml

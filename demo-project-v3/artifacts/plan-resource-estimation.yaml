@@ -1,0 +1,9 @@
+plan_estimations:
+  - plan_id: PLAN-DEMO-001
+    slice_id: FULL_PLAN
+    estimated_requests: 18
+    estimated_prompt_tokens: 32000
+    estimated_completion_tokens: 12000
+    estimation_method: HEURISTIC
+    estimation_owner: planning-lead
+    estimation_timestamp: 2026-02-23T00:00:00Z

@@ -1,6 +1,6 @@
 summary:
-    demo_root: ../../../iqpe-product-template/demo-project-v3
-    checks: 10
+    demo_root: ../../portfolio/iqpe-product-template/demo-project-v3
+    checks: 12
     missing_artifacts: 0
     schema_violations: 0
     status: pass
@@ -34,4 +34,10 @@ features:
       status: pass
     - feature_id: feature-09
       artifact: artifacts/human-readable-overviews.yaml
+      status: pass
+    - feature_id: feature-10
+      artifact: artifacts/plan-resource-estimation.yaml
+      status: pass
+    - feature_id: feature-10
+      artifact: artifacts/developer-agent-usage-report.yaml
       status: pass
