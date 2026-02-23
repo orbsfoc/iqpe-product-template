@@ -1,0 +1,9 @@
+artifacts:
+  required:
+    - release-evidence.yaml
+    - topology-index.yaml
+    - change-log-index.yaml
+  gate_semantics:
+    - PASS
+    - FAIL
+    - BLOCKED

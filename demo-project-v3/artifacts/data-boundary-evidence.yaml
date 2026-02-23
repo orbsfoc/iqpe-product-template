@@ -1,0 +1,9 @@
+agent_local_data:
+  - source: workspace-files
+    class: mutable-context
+mcp_data:
+  - source: docs-graph
+    class: authoritative-read
+evidence_links:
+  - artifact: artifacts/phase-tech-policy.yaml
+    reason: policy-evaluation-input

@@ -1,0 +1,5 @@
+libraries:
+  - library_id: LIB-HTTP-001
+    name: shared-http-client
+    status: approved
+    owner: platform-core

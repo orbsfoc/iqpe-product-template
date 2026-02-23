@@ -1,0 +1,6 @@
+architecture_artifacts:
+  - adr-001
+  - service-model
+operations_artifacts:
+  - runbook-api
+  - oncall-handoff

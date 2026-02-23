@@ -1,0 +1,9 @@
+repositories:
+  - repo_id: iqpe-governance-workflow
+    domain: governance
+  - repo_id: iqpe-mcp-runtime
+    domain: runtime
+services:
+  - service_id: SVC-DEMO-01
+    repo_id: iqpe-mcp-runtime
+    path: Tooling/docflow

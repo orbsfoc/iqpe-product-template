@@ -1,0 +1,7 @@
+phase_policy:
+  phase-01:
+    java: "17"
+    go_tooling: required
+  phase-02:
+    java: "21"
+    go_tooling: required

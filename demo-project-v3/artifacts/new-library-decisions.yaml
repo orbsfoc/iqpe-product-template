@@ -1,0 +1,5 @@
+decisions:
+  - decision_id: NLD-001
+    proposal: introduce-event-bus-adapter
+    outcome: rejected
+    rationale: existing-library-coverage

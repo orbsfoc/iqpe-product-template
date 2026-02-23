@@ -1,0 +1,44 @@
+name: product-template-readiness
+
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+
+jobs:
+  validate-template-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify required baseline docs
+        run: |
+          test -f README.md
+          test -f CHANGELOG.md
+          test -f OWNERS.md
+          test -f docs/README.md
+      - name: Verify template skeleton baseline
+        run: |
+          test -f template-skeleton/README.md
+          test -f template-skeleton/docs/README.md
+          test -f template-skeleton/prompts/README.md
+          test -f template-skeleton/artifacts/template-artifacts-baseline.yaml
+
+  validate-demo-v3-fixture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+      - name: Validate fixture artifacts are present
+        run: |
+          test -f demo-project-v3/artifacts/session-plan-orchestration.yaml
+          test -f demo-project-v3/artifacts/library-catalog.yaml
+          test -f demo-project-v3/artifacts/new-library-decisions.yaml
+          test -f demo-project-v3/artifacts/phase-tech-policy.yaml
+          test -f demo-project-v3/artifacts/tech-radar-summary.yaml
+          test -f demo-project-v3/artifacts/architecture-operations-boundary.yaml
+          test -f demo-project-v3/artifacts/portfolio-topology.yaml
+          test -f demo-project-v3/artifacts/data-boundary-evidence.yaml
+          test -f demo-project-v3/artifacts/code-unit-metadata.yaml
+          test -f demo-project-v3/artifacts/human-readable-overviews.yaml

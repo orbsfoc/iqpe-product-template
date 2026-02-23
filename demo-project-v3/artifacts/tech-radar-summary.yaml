@@ -1,0 +1,8 @@
+radar_entries:
+  - item_id: RAD-001
+    technology: redis
+    version: "7.4"
+    disposition: adopt
+release_summary:
+  checkpoint: phase-04
+  updated_items: 1

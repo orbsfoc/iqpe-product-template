@@ -1,0 +1,8 @@
+system_overview: |
+  Demo system validates v2 IQPE feature artifacts deterministically.
+product_overview: |
+  Demo project v3 exists as a readiness fixture for third-project testing.
+architecture_overview: |
+  Architecture and operations artifacts are separated and explicitly referenced.
+operations_overview: |
+  Operational handoff docs and policy checks are represented in artifacts.

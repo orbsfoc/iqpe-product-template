@@ -1,0 +1,6 @@
+units:
+  - unit_id: UNIT-SVC-DEMO-01
+    kind: service
+    repo: iqpe-mcp-runtime
+    path: Tooling/docflow/internal/runner/v2_demo_readiness.go
+    owner: platform-core

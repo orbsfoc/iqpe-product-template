@@ -1,0 +1,37 @@
+summary:
+    demo_root: ../../../iqpe-product-template/demo-project-v3
+    checks: 10
+    missing_artifacts: 0
+    schema_violations: 0
+    status: pass
+features:
+    - feature_id: feature-01
+      artifact: artifacts/session-plan-orchestration.yaml
+      status: pass
+    - feature_id: feature-02
+      artifact: artifacts/library-catalog.yaml
+      status: pass
+    - feature_id: feature-03
+      artifact: artifacts/new-library-decisions.yaml
+      status: pass
+    - feature_id: feature-04
+      artifact: artifacts/phase-tech-policy.yaml
+      status: pass
+    - feature_id: feature-05
+      artifact: artifacts/tech-radar-summary.yaml
+      status: pass
+    - feature_id: feature-06
+      artifact: artifacts/architecture-operations-boundary.yaml
+      status: pass
+    - feature_id: feature-07
+      artifact: artifacts/portfolio-topology.yaml
+      status: pass
+    - feature_id: feature-08
+      artifact: artifacts/data-boundary-evidence.yaml
+      status: pass
+    - feature_id: feature-09
+      artifact: artifacts/code-unit-metadata.yaml
+      status: pass
+    - feature_id: feature-09
+      artifact: artifacts/human-readable-overviews.yaml
+      status: pass

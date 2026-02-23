@@ -1,0 +1,9 @@
+sessions:
+  - session_id: sess-001
+    story_id: STORY-001
+    phase: phase-02
+execution_tracks:
+  sequenced:
+    - sess-001
+  concurrent: []
+status: approved
